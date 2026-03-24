@@ -1,0 +1,29 @@
+{
+  "skill_name": "ecommerce-builder",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to build an online store for my business. We sell about 500 products across 4 categories. Our customers are in the US and Canada. Can you set up the project for me? Start with Module 1 — just the project scaffolding and configuration.",
+      "expected_output": "Ask the user for store name, brand colors, product categories, and custom product attributes before proceeding. Then create a complete Next.js 14+ project scaffold with App Router, Tailwind CSS configured with the user's brand colors, shadcn/ui installed, proper directory structure for an ecommerce store, TypeScript strict mode, .env.example with all required variables, and ESLint/Prettier config.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need help setting up Stripe payments for my store. We already have the Next.js frontend and Medusa backend running. Our customers pay in USD and CAD, and we want Apple Pay and Google Pay support too. Walk me through Module 4 — the payment integration.",
+      "expected_output": "Stripe integration code including: Medusa stripe plugin configuration, Stripe Elements checkout component, multi-currency support (USD/CAD), Apple Pay/Google Pay via Payment Request Button, webhook handler for payment events, and order confirmation flow.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I need to add product search to my online store. We have about 1000 SKUs and customers need to filter by category, size, color, and price. Please set up Module 5 — the search and product management system.",
+      "expected_output": "Meilisearch integration with: index configuration adapted to the user's product attributes, search sync pipeline with Medusa events, SearchBar component with debounce and autocomplete, faceted filtering (category, size, color, price range, plus any custom attributes), CSV import script, and inventory management setup.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I'm building an online coffee shop. We sell 200 products — beans, equipment, and subscriptions. Our brand colors are warm brown (#6F4E37) and cream (#FFF8DC). Customers are in the US only, paying in USD. Set up the full project starting with Module 1.",
+      "expected_output": "First confirm: store name, product categories (beans, equipment, subscriptions), custom attributes (roast_level, origin, flavor_notes, grind_type). Then scaffold with coffee brand colors, adapted product models, and USD-only currency config.",
+      "files": []
+    }
+  ]
+}
